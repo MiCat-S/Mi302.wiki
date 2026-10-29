@@ -34,7 +34,7 @@ For `X.strm` (or a local video `X.mkv`), Mi302 reads `X-mediainfo.json` from the
 
 ## Probing with ffprobe
 
-For videos without a json file, Mi302 can probe the file itself with ffprobe. The settings are in the collapsed **Settings** section (設定) of the **Media info** card (媒體資訊) on the **Tools** tab (整理). There are two modes, and both can be on.
+For videos without a json file, Mi302 can probe the file itself with ffprobe. The settings are in the collapsed **Settings** section (設定) of the **Media info** card (媒體資訊) on the **Libraries** tab (媒體庫). There are two modes, and both can be on.
 
 ### Probe on open
 
@@ -49,7 +49,7 @@ If you do not want to probe a large batch at once, this mode is enough: the vide
 
 ### Picking what to probe
 
-To probe a batch, use **Pick videos to probe** (挑選要提取的影片) in the card. First turn on **Batch probing** (批次探測) in the **Settings** section at the bottom of the card; it is off by default and is saved as soon as it is switched. Until then, **Start** (開始提取) and the per-title **Probe** buttons (提取) are disabled.
+To probe a batch, use **Pick videos to probe** (挑選要提取的影片) in the card. First turn on **Batch probing** (批次探測) in the **Settings** section at the bottom of the card, or with **Turn on batch probing** (打開批次探測) in the notice under **Start**; it is off by default and is saved as soon as it is switched. Until then, **Start** (開始提取) and the per-title **Probe** buttons (提取) are disabled.
 
 Filters; anything left empty is not limited:
 

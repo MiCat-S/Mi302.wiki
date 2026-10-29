@@ -138,7 +138,7 @@ The card sorts the series in your library into tabs by what there is to do next;
 | --- | --- | --- |
 | 缺集 (missing) | Compared with TMDB, really missing episodes, and not subscribed yet | **Fill** (補全) on a series, or **Fill these N** (補全這 N 部) next to the tabs |
 | 處理中 (in progress) | Every season with missing episodes has been handed to MoviePilot: still subscribed (it is looking for a release), or already sent to the downloader and not in the library yet | Usually nothing; **Fill again** (再補一次) if the download failed |
-| 季號對不上 (season mismatch) | After every season was compared: seasons in the library that TMDB does not have (for example TMDB merges several seasons into one; series that still have uncompared seasons stay on 還沒對照 first), which MoviePilot cannot subscribe to; the tab is hidden when there are none | **Organise** (去整理): pins the series folder at the top of **115 → Organise 115** (115 網盤 → 整理 115 網盤); in the preview, set the TMDB season number (or the episode format) for the season that does not match, then organise |
+| 季號對不上 (season mismatch) | After every season was compared: seasons in the library that TMDB does not have (for example TMDB merges several seasons into one; series that still have uncompared seasons stay on 還沒對照 first), which MoviePilot cannot subscribe to; the tab is hidden when there are none | **Organise** (去整理): pins the series folder at the top of **Tools → Organise 115** (整理 → 整理 115 網盤); in the preview, set the TMDB season number (or the episode format) for the season that does not match, then organise |
 | 還沒對照 (not compared) | New series and new seasons not yet compared with TMDB; series without a tmdbid are here too (scrape them first) | **Check** (檢查) on a series, or **Check these N** (檢查這 N 部) |
 | 不補 (skipped) | Series you marked **Skip** | **Fill again** (恢復補全) |
 | 全部 (all) | Every series; complete ones are marked 齊全 | |
@@ -239,7 +239,7 @@ When MoviePilot hands a torrent to qBittorrent it considers those episodes sent 
 
 ## Organising 115
 
-Series with wrong episode numbers and folders not named to MoviePilot's format are organised or deleted on the **Organise 115** (整理 115 網盤) card on the 115 tab; see [115 cloud sync](115-Cloud-Sync#organising-115). What concerns MoviePilot:
+Series with wrong episode numbers and folders not named to MoviePilot's format are organised or deleted on the **Organise 115** (整理 115 網盤) card on the **Tools** tab (整理); see [115 cloud sync](115-Cloud-Sync#organising-115). What concerns MoviePilot:
 
 - MoviePilot must be v2.11.1-1 or newer. Older versions do not support preview and would really organise when asked to preview, so Mi302 checks the version first (`GET /api/v1/system/env`) and sends nothing if it is too old or unknown.
 - Set up MoviePilot on the **Connection** card. On V3 the API token is enough; on older versions the organised-name query, manual transfer, episode-format recommendation and version APIs only accept an account login, so fill in an administrator's username and password.
@@ -264,7 +264,7 @@ Installing (MoviePilot V3), either way:
 1. Make the `moviepilot-plugin` folder visible to MoviePilot. On the same machine as Mi302 it is `moviepilot-plugin` inside the Mi302 install directory, for example `/root/Mi302/moviepilot-plugin`; otherwise copy the folder over.
 2. Add `PLUGIN_LOCAL_REPO_PATHS=/root/Mi302/moviepilot-plugin` (your path) to `app.env` in MoviePilot's config directory and restart MoviePilot. The path must exist, or MoviePilot fails to load any plugin at start-up.
 3. **Mi302 整理助手** appears in MoviePilot's plugin market. Install it, turn on **Enable** (啟用) and save.
-4. Keep **Use MoviePilot's Mi302 Organizer plugin for names and renames** (用 MoviePilot 的「Mi302 整理助手」外掛算名字、改名) on the **Organise 115** card (on by default). Previews of rename-only folders then say so (只需要改名…).
+4. Keep **Use MoviePilot's Mi302 Organizer plugin for names and renames** (用 MoviePilot 的「Mi302 整理助手」外掛算名字、改名) on, in the collapsed **Organise options** section (整理的選項) of the **Organise 115** card (on by default). Previews of rename-only folders then say so (只需要改名…).
 
 When an update of Mi302 brings a new plugin version, update or reinstall it from MoviePilot's plugin market (for example only 1.1.0 works out names; until it is updated Mi302 keeps using MoviePilot's organise preview). From 1.2.0 the plugin first checks that this MoviePilot version still has the internal functions it uses to work out names (a MoviePilot update may remove them); if any is missing it does not work out names, Mi302 falls back to the organise preview, and the preview notes say the plugin does not match this MoviePilot version (MoviePilot's log lists what is missing).
 
